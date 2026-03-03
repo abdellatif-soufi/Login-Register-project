@@ -15,9 +15,6 @@ A simple **Login and Registration System** built with **PHP, MySQL, and Bootstra
 - Bootstrap 5
 - JavaScript, HTML, CSS
 
-## Screenshots
-![Login Page](screenshot-login.png)
-![Dashboard](screenshot-dashboard.png)
 
 ## Setup Instructions
 1. Clone the repository:
