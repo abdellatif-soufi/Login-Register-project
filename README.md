@@ -39,7 +39,6 @@ Open `index.php` or `login.php` in your browser using your local server.
 
 **Abdellatif Soufi**  
 - GitHub: [https://github.com/abdellatif-soufi](https://github.com/abdellatif-soufi)  
-- LinkedIn / Portfolio: Add your link here (optional)
 
 ---
 
